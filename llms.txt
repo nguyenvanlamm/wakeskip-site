@@ -2,6 +2,20 @@
 
 > An iPhone game, coming soon to the App Store: drift down a paper-festival canal, tear paper screens with a stone and skip it off the water to break low boards. Every skip before a hit pays stones back. 60 short reaches in four chapters plus Endless Canal. No ads, no tracking, no account, plays offline.
 
+Wakeskip is not on the App Store yet; there is no store page or download link.
+
+## Pages
+
 - [Home](https://nguyenvanlamm.github.io/wakeskip-site/): what the game is, how it plays, prices and FAQ
 - [Support](https://nguyenvanlamm.github.io/wakeskip-site/support.html): contact, how to play, purchases and restoring
 - [Privacy](https://nguyenvanlamm.github.io/wakeskip-site/privacy.html): nothing is collected; progress stays on the device
+
+## Facts
+
+- Platform: iPhone. Status: coming soon to the App Store.
+- Play: tap a paper screen to throw a stone through it; a low board breaks only when the stone skips off the water first. A stone that skips once, twice or three times before a hit pays one, two or three stones back. Hitting a screen with the boat costs five stones; the reach ends when the pouch is empty.
+- Content: 60 reaches in four chapters (Morning Market, Noon Regatta, Golden Hour, Summer Shower), each 24 to 40 seconds. Three stars for finishing with as many stones as you started with.
+- Prices: the 60 reaches are free. Endless Canal is a one-time purchase ($2.99): 40 reaches chained into one run, about 8.8 km of canal, with your best distance kept. Six Spare Bags (ten extra stones each) cost $0.99. Spare Bags and Sinkers are also earned by clearing reaches.
+- Privacy: no ads, no ad networks, no analytics, no tracking, no account. Progress stays on the device and is not synced.
+- Connection: plays offline; it contacts the App Store only for purchases (prices, buying and restoring).
+- Contact: lamnv260398@gmail.com
