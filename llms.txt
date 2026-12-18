@@ -1,0 +1,7 @@
+# Wakeskip
+
+> An iPhone game, coming soon to the App Store: drift down a paper-festival canal, tear paper screens with a stone and skip it off the water to break low boards. Every skip before a hit pays stones back. 60 short reaches in four chapters plus Endless Canal. No ads, no tracking, no account, plays offline.
+
+- [Home](https://nguyenvanlamm.github.io/wakeskip-site/): what the game is, how it plays, prices and FAQ
+- [Support](https://nguyenvanlamm.github.io/wakeskip-site/support.html): contact, how to play, purchases and restoring
+- [Privacy](https://nguyenvanlamm.github.io/wakeskip-site/privacy.html): nothing is collected; progress stays on the device
